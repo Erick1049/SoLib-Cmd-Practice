@@ -7,6 +7,7 @@ import com.seattlesolvers.solverslib.command.CommandBase;
 public class main extends CommandBase {
     @SuppressWarnings({"PMD.UnusedPrivateField", "PMD.SingularField"})
 
+    char[] OPERATIONS = {'!', '·', '*', 'x', '/', '÷', '+', '-'};
     Scanner scanner;
     public main() {
         scanner = new Scanner(System.in);
@@ -17,13 +18,18 @@ public class main extends CommandBase {
         String INPUT = scanner.nextLine();
         byte level = 0;
         ArrayList<Byte> orders = new ArrayList<>();
-        ArrayListint[] opPos;
+        ArrayList<Integer> opPos = new ArrayList<>();
         for (int i = 0; i <= INPUT.length(); ++i) {
             if (INPUT.charAt(i) == '(') { level += 1; }
             if (INPUT.charAt(i) == ')') { level -= 1; }
-            if (INPUT.charAt(i) == '+') {
+            if (
+                INPUT.charAt(i) == '+' || INPUT.charAt(i) == '-'
+            ) {
                 orders.add((byte) (3 * level));
-                opPos[opPos.length] = i;
+                opPos.add(i);
+            } else if (
+                ) {
+
             }
         }
     }
