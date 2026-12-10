@@ -1,5 +1,7 @@
 package org.firstinspires.ftc.teamcode;
 
+import static org.firstinspires.ftc.teamcode.Calculator.solve;
+
 import java.util.Scanner;
 import com.seattlesolvers.solverslib.command.CommandBase;
 
@@ -13,7 +15,7 @@ public class main extends CommandBase {
 
     @Override
     public void execute() {
-        String INPUT = scanner.nextLine();
-
+        String input = scanner.nextLine();
+        solve(input);
     }
 }
